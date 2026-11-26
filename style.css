@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background:
+        radial-gradient(circle at top left, #7138f5, transparent 40%),
+        radial-gradient(circle at bottom right, #263fe8, transparent 40%),
+        #070b27;
+}
+
+/* Main Container */
+
+.todo-container {
+    width: 480px;
+    padding: 35px;
+    margin: 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 0 50px rgba(84, 44, 255, 0.2);
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.check-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 22px;
+    font-size: 50px;
+    font-weight: bold;
+
+    background: linear-gradient(135deg, #b02cff, #3584ff);
+    box-shadow: 0 0 30px rgba(118, 75, 255, 0.4);
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+h1 span {
+    background: linear-gradient(90deg, #a72aff, #35a9ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 35px;
+    color: #c4c6e7;
+    letter-spacing: 3px;
+}
+
+/* Search */
+
+.search-section {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #c6c5ef;
+}
+
+input {
+    width: 100%;
+    padding: 18px;
+    outline: none;
+    color: white;
+    font-size: 15px;
+
+    border: 1px solid rgba(151, 120, 255, 0.6);
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.07);
+}
+
+input::placeholder {
+    color: #aaaacb;
+}
+
+input:focus {
+    border-color: #56a2ff;
+    box-shadow: 0 0 12px rgba(86, 120, 255, 0.2);
+}
+
+/* Todo List */
+
+.todo-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 18px;
+
+    border: 1px solid rgba(155, 126, 255, 0.3);
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item span {
+    flex: 1;
+    font-size: 16px;
+}
+
+/* Checkbox Circle */
+
+.circle {
+    width: 25px;
+    height: 25px;
+    border: 2px solid #a38aff;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+
+    background: rgba(145, 115, 255, 0.2);
+}
+
+/* Add Task Section */
+
+.add-section {
+    margin-top: 45px;
+}
+
+.add-section input {
+    margin-bottom: 15px;
+}
+
+/* Add Button */
+
+.add-btn {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 50px;
+
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+
+    background: linear-gradient(90deg, #a629ff, #318dff);
+    box-shadow: 0 5px 25px rgba(91, 76, 255, 0.3);
+}
+
+/* Hover Effects */
+
+.todo-item:hover {
+    border-color: #7f70ff;
+    background: rgba(255, 255, 255, 0.12);
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: rgba(255, 70, 100, 0.3);
+}
+
+.add-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+
+    .todo-container {
+        width: 95%;
+        padding: 22px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .todo-item {
+        gap: 12px;
+        padding: 14px;
+    }
+}
+.todo-list li button {
+    background: rgba(255, 80, 100, 0.15);
+    border: 1px solid rgba(255, 80, 100, 0.3);
+    color: #ff6b81;
+
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+
+    border-radius: 12px;
+    cursor: pointer;
+}
+.todo-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
